@@ -1,0 +1,10 @@
+===== BẰNG CHỨNG: CHECKPOINT PRETRAINED KHÔNG KHẢ DỤNG (V3) =====
+Thời gian chụp: 2026-10-06 20:01:23.869998
+
+--- Thử cách 1: wandb.init() + use_artifact() ---
+LỖI (như dự kiến): TypeError: Cannot use artifact when in offline mode.
+
+--- Thử cách 2: wandb.Api() chế độ chỉ đọc ---
+LỖI (như dự kiến): CommError: the provided API key cannot access this resource, check credentials
+
+===== KẾT LUẬN: cả 2 cách đều bị từ chối quyền truy cập =====
