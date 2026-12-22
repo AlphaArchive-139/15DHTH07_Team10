@@ -3,7 +3,6 @@
 Bài giữa kỳ khảo sát khả năng đi bộ của robot hình người ToddlerBot trong mô phỏng MuJoCo. Nhóm so sánh lần chạy cơ sở với các lần chạy thay đổi khối lượng hoặc ma sát trượt, rồi đo sai số giữa chuyển động quan sát được và lệnh điều khiển.
 
 - [Báo cáo giai đoạn 1 (PDF)](BaoCao_GiaiDoan1_HR11_ToddlerBot.pdf)
-- [Video đánh giá giữa kỳ](../Video%20Assesment/Gi%E1%BB%AFa%20K%E1%BB%B3/README.md)
 
 ## Mã nguồn và minh chứng
 
