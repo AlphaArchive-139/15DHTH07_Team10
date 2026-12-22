@@ -1,0 +1,14 @@
+brax
+flax
+gin-config
+jax
+moviepy<2.0
+mujoco
+mujoco-mjx
+numpy
+Pillow
+PyYAML
+rsl-rl-lib
+torch
+tqdm
+wandb
