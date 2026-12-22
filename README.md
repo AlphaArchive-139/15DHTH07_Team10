@@ -41,6 +41,12 @@ Repo này tổng hợp bài làm của nhóm 10 trong toàn bộ quá trình h�
 │
 ├── Nhom10_BaiTapTrenLop.pdf (Tổng hợp các câu hỏi thảo luận liên quan của đầu mỗi phần trong chương.)
 └── README.md
+
+Mục release có hai file (Vì hai file này lớn hơn so với lại quy định của GitHub nên nhóm quyết định đẩy lên mục Release để tải về cho nó tiện):
+Release
+│
+├── Video Assesment (Trần Nghị): Chứa hai file zip có Video quay Giữa kỳ và Cuối kỳ của thành viên Trần Nghị
+└── Dataset cho bài Cuối Kỳ: Đâu có mà ngờ 1500 hình ảnh nó lại lớn hơn 25MB khi nén lại đâu chứ...
 ```
 
 ---
@@ -50,5 +56,5 @@ Xem hướng dẫn trong file README của folder Giữa Kỳ, Cuối Kỳ và T
 
 ---
 
-Chúc các bạn coding vui vẻ!
+**Chúc các bạn coding vui vẻ!**
 
