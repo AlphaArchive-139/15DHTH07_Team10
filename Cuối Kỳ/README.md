@@ -39,6 +39,9 @@ Khuyến nghị sử dụng môi trường ảo Python ($\ge 3.10$) và cài đ�
 ```bash
 pip install -r requirements.txt
 ```
+Trong directory này không có file dataset cần thiết, các bạn hãy vào phần release của nhóm để tải cụm file cần thiết.
+
+https://github.com/AlphaArchive-139/15DHTH07_Team10/releases/tag/Dataset
 
 ---
 
