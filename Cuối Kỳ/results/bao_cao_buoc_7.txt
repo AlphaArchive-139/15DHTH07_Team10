@@ -1,0 +1,36 @@
+====================================================================================
+BÁO CÁO TỔNG HỢP BƯỚC 7 — PHÂN TÍCH CẤU TRÚC & TRẢ LỜI CÂU HỎI NGHIÊN CỨU
+====================================================================================
+(a) TRỰC QUAN HÓA 12 THÀNH PHẦN CHÍNH ĐẦU & 9 ẢNH TIÊU BIỂU:
+    - Lưới 12 PC (64x64)   : /home/malpha/Documents/Python/PythonProject/Cuối Khóa/results/hinh/b7_12_thanh_phan_chinh.png
+    - Lưới 9 ảnh tiêu biểu : /home/malpha/Documents/Python/PythonProject/Cuối Khóa/results/hinh/b7_9_anh_tieu_bieu_12_pc.png
+
+(b) BẢNG CHÉO CỤM × NHÃN & PHÂN TÍCH CẶP CLOUDY - FOGGY:
+    Không gian phân tích: PCA k = 5 chiều | Số cụm k-means = 5
+    ARI = 0.1985 | NMI = 0.2592 | Silhouette = 0.2199
+    
+    Bảng chéo Cụm × Nhãn thật:
+    Cụm         cloudy     foggy     rainy     shine   sunrise     Tổng  Nhãn chính (độ thuần)   
+    --------------------------------------------------------------------------------------------
+    Cụm 0           96        22       150        66        20      354  rainy (42.4%)           
+    Cụm 1          108       178        43        42        42      413  foggy (43.1%)           
+    Cụm 2           37        29        38       138         1      243  shine (56.8%)           
+    Cụm 3            0        12         0         1       210      223  sunrise (94.2%)         
+    Cụm 4           59        59        69         3        77      267  sunrise (28.8%)         
+    
+    Phân tích riêng cặp 'cloudy' và 'foggy':
+      - Phân bố 'cloudy' qua 5 cụm: [96, 108, 37, 0, 59] (tổng 300)
+      - Phân bố 'foggy'  qua 5 cụm: [22, 178, 29, 12, 59] (tổng 300)
+      - Cụm tập trung nhiều nhất cả hai lớp là Cụm 1: gồm 108 ảnh 'cloudy' và 178 ảnh 'foggy' (chiếm 69.2% quy mô cụm này).
+    - File CSV bảng chéo   : /home/malpha/Documents/Python/PythonProject/Cuối Khóa/results/bang_cheo_cum_nhan.csv
+    - Hình minh họa trộn   : /home/malpha/Documents/Python/PythonProject/Cuối Khóa/results/hinh/b7_cum_tron_cloudy_foggy.png
+
+(c) BASELINE 2 ĐẶC TRƯNG THỦ CÔNG (ĐỘ SÁNG V & ĐỘ BÃO HÒA S TRUNG BÌNH):
+    - ARI (10 lần chạy)    : 0.2184 ± 0.0005
+    - NMI (10 lần chạy)    : 0.2942 ± 0.0004
+    - Silhouette           : 0.3575 ± 0.0001
+
+(d) ĐỐI CHỨNG PHÂN LỚP CÓ GIÁM SÁT (LOGISTIC REGRESSION, STRATIFIED 5-FOLD):
+    - Trên PCA (k=5  )    : Accuracy = 0.6713 ± 0.0141 | Macro-F1 = 0.6633 ± 0.0142
+    - Trên 12.288 pixel    : Accuracy = 0.7067 ± 0.0225 | Macro-F1 = 0.7065 ± 0.0230
+====================================================================================

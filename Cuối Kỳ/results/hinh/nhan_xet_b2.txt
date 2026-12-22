@@ -1,0 +1,11 @@
+Hình 1 (Lưới ảnh mẫu): Các lớp thời tiết có sự giao thoa thị giác rõ rệt (nhiều ảnh `rainy` có nền trời xám giống `cloudy`/`foggy`, trong khi `sunrise` và `shine` có độ tương phản màu sắc mạnh hơn hẳn).
+
+Hình 2 (Biểu đồ cột phân bố lớp): Dữ liệu mất cân bằng nhẹ với `sunrise` nhiều nhất (350 ảnh) gấp 1.40 lần lớp ít nhất là `shine` (250 ảnh), do đó cần chia phân tầng (stratified) và dùng macro-F1 thay vì chỉ nhìn accuracy.
+
+Hình 3 (Biểu đồ hộp độ sáng): `foggy` có trung vị độ sáng cao nhất (0.539) do màn sương trắng khuếch tán ánh sáng, tách biệt rõ rệt với `sunrise` có trung vị độ sáng thấp nhất (0.529) vì chụp lúc mặt trời thấp và nhiều vùng tối ngược sáng.
+
+Hình 4 (Biểu đồ violin độ bão hòa): `foggy` bị nén chặt ở vùng bão hòa rất thấp (trung vị 0.111, sắc xám nhạt), trái ngược hoàn toàn với `sunrise` (trung vị 0.589) và `shine` (0.459) trải dài ở vùng bão hòa cao — lý giải vì sao chỉ 2 đặc trưng (độ sáng, độ bão hòa) đã đủ tách nhóm đáng kể.
+
+Hình 5 (Biểu đồ mật độ kích thước ảnh gốc): Dữ liệu có tới 761 kích thước khác nhau và 91.3% là ảnh nằm ngang (Rộng > Cao), nên việc co thẳng về 64×64 px làm thay đổi tỉ lệ khung hình nhưng giữ trọn bố cục bầu trời.
+
+Hình 6 (Biểu đồ phân tán PC1–PC2): Hai trục chính đầu tiên đã giữ tới 49.5% tổng phương sai; các điểm trải thành dải liên tục theo độ sáng/tông màu (PC1) thay vì tách thành 5 cụm rời rạc, báo hiệu gom cụm không giám sát sẽ bị trộn mạnh ở vùng giao thoa.

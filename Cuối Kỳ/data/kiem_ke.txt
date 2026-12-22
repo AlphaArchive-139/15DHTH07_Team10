@@ -1,0 +1,49 @@
+======================================================================
+KIỂM KÊ DỮ LIỆU GỐC - Multi-class Weather Dataset
+======================================================================
+Thư mục lớp      : /home/malpha/Documents/Python/PythonProject/Cuối Khóa/data/raw
+Kích thước đích  : 64x64x3 = 12288 chiều
+Thư mục cùng cấp bị bỏ qua: ['alien_test']
+
+1) ĐẾM SỐ ẢNH TỪNG LỚP (sau khi lọc)
+lớp         tệp thô  không phải ảnh  ảnh hỏng  ảnh hợp lệ    tỉ lệ
+cloudy          300               0         0         300    20.0%
+foggy           300               0         0         300    20.0%
+rainy           300               0         0         300    20.0%
+shine           250               0         0         250    16.7%
+sunrise         350               0         0         350    23.3%
+TỔNG           1500               0         0        1500     100%
+Lớp đông nhất: sunrise (350), ít nhất: shine (250), tỉ lệ max/min = 1.40
+Baseline 'đoán lớp đông nhất': độ chính xác = 0.2333
+
+2) TỆP BỊ LOẠI
+Không phải ảnh (theo đuôi tệp): 0
+Ảnh hỏng, không mở được      : 0
+
+3) ĐỐI CHIẾU VỚI ĐỀ TÀI
+Đề tài ghi ≈ 1530 ảnh; thực tế hợp lệ = 1500 (chênh -30, -1.96%).
+   -> CÓ CHÊNH LỆCH: cần nêu trong báo cáo (nguồn dữ liệu có thể đã đổi so với lúc soạn đề,
+      hoặc do đã loại tệp hỏng/không phải ảnh ở mục 2). Đề tài chỉ ghi số tham chiếu.
+Tỉ số p/n = 12288/1500 = 8.19  (đề tài nói ≈ 8 lần)
+Trần PCA lý thuyết min(n-1, p) = 1499
+
+4) MA TRẬN DỮ LIỆU THÔ (trước chuẩn hoá)
+Số dòng (ảnh) : 1500
+Số cột (đặc trưng) sau khi làm phẳng: 12288  (mỗi cột là một kênh R/G/B của một điểm ảnh)
+Kiểu dữ liệu  : uint8, miền 0..255; nhãn là chuỗi tên lớp
+Ô khuyết      : kiểu uint8 không chứa NaN; ảnh không đọc được đã bị loại ở mục 2. (Bảng cột/NaN của ma trận sau chuẩn hoá nằm ở kiem_ke_tien_xu_ly.txt)
+
+5) BẢN GHI TRÙNG LẶP HOÀN TOÀN
+Trùng theo nội dung tệp (MD5)       : 38 bản thừa, 0 nhóm nằm ở NHIỀU lớp
+Trùng theo điểm ảnh sau khi thu nhỏ : 38 bản thừa, 0 nhóm nằm ở NHIỀU lớp
+   (Bước này chỉ báo cáo. Loại hay giữ do data/tien_xu_ly.py quyết định theo --trung.)
+
+6) KÍCH THƯỚC ẢNH GỐC (trước khi thu nhỏ)
+Rộng : min=158, trung vị=333, max=6757
+Cao  : min=110, trung vị=275, max=4507
+Số kích thước khác nhau: 761
+Ảnh có cạnh nhỏ hơn 64 (bị phóng to): 0
+Tỉ lệ rộng/cao: trung vị=1.50, min=0.56, max=3.10  (thu nhỏ bằng co thẳng nên ảnh bị méo nếu tỉ lệ khác 1)
+Chế độ màu gốc: RGB=1494, L=2, RGBA=2, P=2  (tất cả đã chuyển RGB)
+
+Nguồn: bộ nhớ đệm cục bộ; thời gian đọc ảnh gốc lần gần nhất: 28.4s
